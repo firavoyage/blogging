@@ -1,5 +1,9 @@
 {
   "folders": [
+    {
+      "name": "cp",
+      "path": "../../f/cp"
+    },
     // {
     //   "name": "intuitive",
     //   "path": "../../f/intuitive"
@@ -31,10 +35,6 @@
     {
       "name": "knowledge",
       "path": "../../f/.knowledge"
-    },
-    {
-      "name": "cp",
-      "path": "../../f/cp"
     },
     {
       "name": "drafts",
