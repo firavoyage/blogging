@@ -663,6 +663,7 @@ $fira$ `elegance`
   - nekomonogatari black (2012)
   - nekomonogatari white (2013)
   - kabukimonogatari (2013)
+  - hanamonogatari (2014)
   - .air (2005)
   - .sword art online (2012)
   - .re: zero - starting life in another world (2016)
