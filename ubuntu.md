@@ -3424,7 +3424,7 @@ pi install npm:pi-web-access
 pi install npm:pi-bar
 pi install npm:pi-usage-widget
 pi install npm:pi-better-edit
-pi install npm:@narumitw/pi-plan-mode
+# pi install npm:@narumitw/pi-plan-mode
 
 b add -g @deepseek-ai/dsh
 # dsh web --port 3081
