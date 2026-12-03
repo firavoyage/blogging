@@ -620,7 +620,11 @@ replaced header 3 dates (`yyyymmdd`) to months (`month year`)
 ## hanamonogatari (2014)
 
 - `1` 2026.11.30
-- `2` 2026.11.31
+- `2` 2026.12.01
+
+## bang dream! yume mita (2026)
+
+- `1` 2026.12.03
 
 # gaming
 
