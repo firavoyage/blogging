@@ -753,6 +753,7 @@ $fira$ `elegance`
   - refactoring ui (adam wathan & steve schoger)
   - react docs (learn on react.dev)
   - the stranger (albert camus)
+  - if on a winter's night a traveler (italo calvino)
   - .clrs
   - .make (levelsio)
   - .mathematical olympiad series (xiong bin)
@@ -778,7 +779,6 @@ $fira$ `elegance`
   - ..nameless flowers (gu cheng)
   - ..stray birds (rabindranath tagore)
   - ..pride and prejudice (jane austen)
-  - ..if on a winter's night a traveler (italo calvino)
   - ..jin ping mei (lanling xiaoxiao sheng)
   - ..remarks on the song lyric and the human condition (wang guowei)
   - ..the literary mind and the carving of dragons (liu xie)
