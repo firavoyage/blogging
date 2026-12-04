@@ -44,10 +44,10 @@
     //   "name": "apps",
     //   "path": "../../f/apps"
     // },
-    {
-      "name": "scaffold",
-      "path": "../../f/scaffold"
-    },
+    // {
+    //   "name": "scaffold",
+    //   "path": "../../f/scaffold"
+    // },
     // {
     //   "name": "quote",
     //   "path": "../../f/quote"

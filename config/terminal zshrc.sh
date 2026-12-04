@@ -737,70 +737,74 @@ vps_sync() {
         "$1" "root@$vps_ip:$2"
 }
 
-update_lib(){
-  name='lib'
+# update_lib(){
+#   name='lib'
 
-  # find the nearest parent node_modules directory
-  prev_current_dir="$PWD"
+#   # find the nearest parent node_modules directory
+#   prev_current_dir="$PWD"
 
-  current_dir="$PWD"
+#   current_dir="$PWD"
 
-  while [[ "$current_dir" != "/" && ! -d "$current_dir/node_modules" ]]; do
-    current_dir="$(dirname "$current_dir")"
-  done
+#   while [[ "$current_dir" != "/" && ! -d "$current_dir/source" ]]; do
+#     current_dir="$(dirname "$current_dir")"
+#   done
 
-  node_modules_dir="$current_dir/source"
-  # node_modules_dir="$current_dir/node_modules"
+#   node_modules_dir="$current_dir/source"
+#   # while [[ "$current_dir" != "/" && ! -d "$current_dir/node_modules" ]]; do
+#   #   current_dir="$(dirname "$current_dir")"
+#   # done
 
-  # prevent reverting to prev cached lib when adding new pkgs
-  bun_lock="$current_dir/bun.lock"
-  rm -f bun_lock
+#   # node_modules_dir="$current_dir/node_modules"
 
-  # move into the target folder
-  target_dir="$node_modules_dir/$name"
-  cd "$target_dir" || exit 1
+#   # prevent reverting to prev cached lib when adding new pkgs
+#   bun_lock="$current_dir/bun.lock"
+#   rm -f bun_lock
 
-  # remove everything except node_modules
-  find . -mindepth 1 -maxdepth 1 ! -name "node_modules" -exec rm -rf -- {} +
+#   # move into the target folder
+#   target_dir="$node_modules_dir/$name"
+#   cd "$target_dir" || exit 1
 
-  # copy everything from the source folder except node_modules
-  source_dir="/home/fira/Documents/f/$name"
+#   # # remove everything except node_modules
+#   # find . -mindepth 1 -maxdepth 1 ! -name "node_modules" -exec rm -rf -- {} +
 
-  find "$source_dir" -mindepth 1 -maxdepth 1 ! -name "node_modules" \
-    -exec cp -a -t "$target_dir" -- {} +
+#   # copy everything from the source folder except node_modules
+#   source_dir="/home/fira/Documents/f/$name"
 
-  cd $prev_current_dir
+#   find "$source_dir" -mindepth 1 -maxdepth 1 ! -name "node_modules" \
+#     -exec cp -a -t "$target_dir" -- {} +
 
-  command tmux new-session -d "
-  name='lib' && 
-  export GIT_DIR="/home/fira/Documents/f/.git/.git_$name" && 
-  export GIT_WORK_TREE="/home/fira/Documents/f/$name" &&
-  git add . &&
-  git commit -m '.' || true &&
-  git push -f g
-  "
+#   cd $prev_current_dir
 
-  # command tmux new-session -d -s lib_sync "
-  # name='lib' && 
-  # export GIT_DIR="/home/fira/Documents/f/.git/.git_$name" && 
-  # export GIT_WORK_TREE="/home/fira/Documents/f/$name" &&
-  # git add . &&
-  # git commit -m '.' || true &&
-  # git push -f g &&
-  # exec zsh
-  # "
+#   command tmux new-session -d "
+#   name='lib' && 
+#   export GIT_DIR="/home/fira/Documents/f/.git/.git_$name" && 
+#   export GIT_WORK_TREE="/home/fira/Documents/f/$name" &&
+#   git add . &&
+#   git commit -m '.' || true &&
+#   git push -f g
+#   "
 
-  # (nohup zsh > /dev/null 2>&1 <<- 'EOF' &
-  # export GIT_DIR="/home/fira/Documents/f/.git/.git_$name"
-  # export GIT_WORK_TREE="/home/fira/Documents/f/$name"
+#   # command tmux new-session -d -s lib_sync "
+#   # name='lib' && 
+#   # export GIT_DIR="/home/fira/Documents/f/.git/.git_$name" && 
+#   # export GIT_WORK_TREE="/home/fira/Documents/f/$name" &&
+#   # git add . &&
+#   # git commit -m '.' || true &&
+#   # git push -f g &&
+#   # exec zsh
+#   # "
 
-  # git add .
-  # git commit -m '.' || true
+#   # (nohup zsh > /dev/null 2>&1 <<- 'EOF' &
+#   # export GIT_DIR="/home/fira/Documents/f/.git/.git_$name"
+#   # export GIT_WORK_TREE="/home/fira/Documents/f/$name"
 
-  # git push -f g
-	# EOF
-  # )
-}
+#   # git add .
+#   # git commit -m '.' || true
+
+#   # git push -f g
+# 	# EOF
+#   # )
+# }
 
 update_lib_cleanly(){
   name='lib'
@@ -813,8 +817,8 @@ update_lib_cleanly(){
 
   git push -f g
 
-  bun rm $name
-  bun add github:firahq/$name --force
+  # bun rm $name
+  # bun add github:firahq/$name --force
 }
 
 scaffold(){
