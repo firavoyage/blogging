@@ -122,6 +122,8 @@
       "**/.gitignore": true,
       "**/.ignore": true,
       "**/.hidden": true,
+      // links
+      "**/AGENTS.md": true,
       // temp
       // "**/message.md": true
     },
