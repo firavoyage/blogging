@@ -469,6 +469,11 @@ sudo systemctl restart earlyoom
   sudo passwd -d fira
 
   rm -rf ~/.local/share/keyrings
+
+  echo 'fira ALL=(ALL:ALL) NOPASSWD:ALL' | sudo tee /etc/sudoers.d/010-fira-nopasswd >/dev/null
+  sudo chmod 0440 /etc/sudoers.d/010-fira-nopasswd
+  sudo visudo -cf /etc/sudoers.d/010-fira-nopasswd      # must print "parsed OK"
+  sudo -n true && echo "NOPASSWD active"
   ```
 
 ## `software & updates`
