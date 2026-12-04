@@ -20,10 +20,10 @@
       "name": "launch data",
       "path": "/home/fira/.launch"
     },
-    {
-      "name": "lib",
-      "path": "../../f/lib"
-    },
+    // {
+    //   "name": "lib",
+    //   "path": "../../f/lib"
+    // },
     {
       "name": "humility",
       "path": "../../f/humility"

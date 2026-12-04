@@ -749,7 +749,8 @@ update_lib(){
     current_dir="$(dirname "$current_dir")"
   done
 
-  node_modules_dir="$current_dir/node_modules"
+  node_modules_dir="$current_dir/source"
+  # node_modules_dir="$current_dir/node_modules"
 
   # prevent reverting to prev cached lib when adding new pkgs
   bun_lock="$current_dir/bun.lock"
