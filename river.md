@@ -31630,3 +31630,14 @@ google ai mode citation "jumping" was eventually fixed on web.
 so as the weird sidebar.
 
 ---
+
+
+
+## dec 2026
+
+google search local Goooooogle img is still of low resolution.
+
+idk
+
+---
+
