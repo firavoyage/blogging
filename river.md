@@ -31641,3 +31641,12 @@ idk
 
 ---
 
+i guess i may deprecate big tech tools,
+
+and just ask web search questions on Documents/f, pi.
+
+like for quick "what do ppl say" "compare libs" searches.
+
+<!-- still, a custom approach might not match the speed of google. but it's really solvable. -->
+
+---
