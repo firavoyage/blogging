@@ -31651,3 +31651,17 @@ like for quick "what do ppl say" "compare libs" searches.
 <!-- still, a custom approach might not match the speed of google. but it's really solvable. -->
 
 ---
+
+> 2026 — Year in Search
+
+wow. dejavu.
+
+i thought it would be.
+
+...
+
+> Contrary to Google, there is an entire world outside of the USA
+
+---
+
+
