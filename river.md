@@ -623,6 +623,7 @@ replaced header 3 dates (`yyyymmdd`) to months (`month year`)
 - `2` 2026.12.01
 - `3` 2026.12.11
 - `4` 2026.12.14
+- `5` 2026.12.15
 
 ## bang dream! yume mita (2026)
 
