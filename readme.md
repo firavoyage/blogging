@@ -120,6 +120,8 @@ $fira$ `elegance`
 
 ## perception
 
+<!-- /home/fira -->
+
 - flavors
   - americano coffee
   - oolong/jasmine/earl grey tea
