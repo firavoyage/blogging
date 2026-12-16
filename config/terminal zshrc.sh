@@ -724,10 +724,7 @@ run_script(){
 alias r='run_script'
 
 vps() {
-    SSHPASS="$vps_password" sshpass -e ssh \
-        -o StrictHostKeyChecking=no \
-        -o UserKnownHostsFile=/dev/null \
-        "root@$vps_ip" "$@"
+  SSHPASS="$vps_password" sshpass -e ssh "root@$vps_ip" "$@"
 }
 
 vps_sync() {
