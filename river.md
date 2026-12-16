@@ -31669,3 +31669,16 @@ i thought it would be.
 > 烂不烂？烂！ 看不看？看！
 
 ---
+
+recollection.
+
+chyk is smart.
+
+im overly obsessed and often argue w ppl on trivial points.
+while chyk only responds when matters, as i realize later.
+
+well played.
+
+btw, they have some personal idea on mtfs. they generally refuse to play w those of suicide attempts overdose and sex work. maybe it's more related to socioeconomics stuff.
+
+---
