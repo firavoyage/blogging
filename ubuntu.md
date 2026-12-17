@@ -2336,6 +2336,8 @@ ctrl shift jk: add cursor
 - install persistent side loaded extensions <!-- might not work with standard version. might not work fine even on dev versions. -->
   - about:config `xpinstall.signatures.required` `false`
 - install extensions
+  - navigate: vimium https://addons.mozilla.org/en-US/firefox/addon/vimium-ff/
+    - advanced options: use smooth scrolling `off`
   - simplify: ublock origin https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/
     - filter lists: add `cookie notices`, `annoyances`.
   - automate: violentmonkey https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/
