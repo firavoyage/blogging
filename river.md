@@ -31683,3 +31683,10 @@ well played.
 btw, they have some personal idea on mtfs. they generally refuse to play w those of suicide attempts overdose and sex work. maybe it's more related to socioeconomics stuff.
 
 ---
+
+> hi
+
+> what can you do
+
+---
+
