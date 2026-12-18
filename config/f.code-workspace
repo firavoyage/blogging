@@ -124,6 +124,7 @@
       "**/.hidden": true,
       // links
       "**/AGENTS.md": true,
+      "contributing.md": true,
       // temp
       // "**/message.md": true
     },
