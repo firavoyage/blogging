@@ -40,58 +40,14 @@
       "name": "drafts",
       "path": "../../f/drafts"
     },
-    // {
-    //   "name": "apps",
-    //   "path": "../../f/apps"
-    // },
-    // {
-    //   "name": "scaffold",
-    //   "path": "../../f/scaffold"
-    // },
-    // {
-    //   "name": "quote",
-    //   "path": "../../f/quote"
-    // },
-    // {
-    //   "name": "proxy",
-    //   "path": "../../f/proxy"
-    // },
-    // {
-    //   "name": "have",
-    //   "path": "../../f/have"
-    // },
-    // {
-    //   "name": "have data",
-    //   "path": "/home/fira/.have"
-    // },
-    // {
-    //   "name": "serve",
-    //   "path": "../../f/serve"
-    // },
-    // {
-    //   "name": "para",
-    //   "path": "../../f/para"
-    // },
-    // {
-    //   "name": "edit",
-    //   "path": "../../f/edit"
-    // },
-    // {
-    //   "name": "export",
-    //   "path": "../../f/export"
-    // },
-    // {
-    //   "name": "observe",
-    //   "path": "../../f/observe"
-    // },
-    // {
-    //   "name": "repo",
-    //   "path": "../../f/repo"
-    // },
-    // {
-    //   "name": "math",
-    //   "path": "../../f/pure/math"
-    // },
+    {
+      "name": "metadata",
+      "path": "../../f/metadata"
+    },
+    {
+      "name": "pi export",
+      "path": "../../f/pi export"
+    },
   ],
   "settings": {
     // turn off typecheck and linting for rapid dev (typing in "broken state")
