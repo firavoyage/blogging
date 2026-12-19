@@ -2347,6 +2347,7 @@ ctrl shift jk: add cursor
   - export account login states: cookie editor https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/
   - dev: react developer tools https://addons.mozilla.org/en-US/firefox/addon/react-devtools/
   - normalize the internet: snowflake https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/
+- settings: search: trending search suggestions `off`
 
 ## `clocks`
 
