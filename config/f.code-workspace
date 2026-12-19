@@ -65,6 +65,7 @@
       "**/pnpm-lock.yaml": true,
       // build
       // "**/build/**": true, // actual build
+      "**/target/**": true, // you never look into build for rust
       "**/.build/**": true, // temperory cache
       "**/.vite/**": true,
       "**/.parcel/**": true,
@@ -87,7 +88,8 @@
     "search.exclude": {
       "**/legacy/**": true,
       "**/archive/**": true,
-      "**/node_modules/**": true
+      "**/node_modules/**": true,
+      "**/target/**": true, // you never look into build for rust
       // "**/build/**": true,
       // "**/.build/**": true,
     },
