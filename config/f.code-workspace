@@ -72,7 +72,7 @@
       "**/.parcel-cache/**": true,
       // static config
       "**/bunfig.toml": true,
-      "**/tsconfig.json": true,
+      // "**/tsconfig.json": true,
       "**/.prettierrc": true,
       "**/pyproject.toml": true,
       "**/.clang-format": true,
