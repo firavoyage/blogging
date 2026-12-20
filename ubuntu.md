@@ -681,9 +681,9 @@ sudo systemctl restart earlyoom
         "**/*.css",
         "!**/legacy/**",
         "!**/.build/**",
-        "!**/build/**",
+        "!**/build/**"
       ],
-      "css.lint.emptyRules": "ignore",
+      "css.lint.emptyRules": "ignore"
     }
     ```
 
@@ -1431,20 +1431,20 @@ sudo systemctl restart earlyoom
         "when": "editorTextFocus && !editorReadonly && editorLangId == 'mdx'"
       },
       {
-          "key": "escape",
-          "command": "runCommands",
-          "args": {
-              "commands": [
-                  {
-                      "command": "editor.actions.findWithArgs",
-                      "args": {
-                          "searchString": ""
-                      }
-                  },
-                  "closeFindWidget"
-              ]
-          },
-          "when": "findWidgetVisible && !editorHasSelection"
+        "key": "escape",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            {
+              "command": "editor.actions.findWithArgs",
+              "args": {
+                "searchString": ""
+              }
+            },
+            "closeFindWidget"
+          ]
+        },
+        "when": "findWidgetVisible && !editorHasSelection"
       },
       {
         "key": "ctrl+alt+b",
@@ -2288,6 +2288,11 @@ ctrl shift jk: add cursor
 - install extensions
   - navigate: vimium https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb
     - advanced options: use smooth scrolling `off` <!-- feeling a little dizzy for some reason when smooth -->
+    - custom key mappings <!-- in case it causes problems when you are not aware of non insert mode, as i focuses the input heuristically -->
+      ```
+      unmap x
+      unmap o
+      ```
   - navigate: vimium new tab https://chromewebstore.google.com/detail/vimium-new-tab-page/leohhkagdnmgbpfbnflhjmnpcjpcjmgm
     - disable intention if you like
   - style: justblack https://chromewebstore.google.com/detail/just-black/aghfnjkcakhmadgdomlmlhhaocbkloab
