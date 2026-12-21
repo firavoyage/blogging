@@ -841,6 +841,11 @@ archive(){
   done
 
   cp -r "$repo_dir/source" "$repo_dir/archive/$version"
+
+  if [[ -f "$repo_dir/changes.md" ]]; then
+    perl -i -0777 -pe 's/\s*\z//' "$repo_dir/changes.md"
+    printf '\n\n> %s <!-- %s -->\n' "$version" "$(date '+%Y-%m-%d %H:%M')" >> "$repo_dir/changes.md"
+  fi
 }
 
 # Environment
