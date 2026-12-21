@@ -1,5 +1,8 @@
 # Shell Settings
 
+# load secrets (never read this file)
+source "$HOME/.zshrc.private" || true
+
 # normalize terminal value, merge values of the same type to silence tput false positives
 if [ -z "$TERM" ] || [ "$TERM" = "unknown" ]; then
     export TERM=dumb
@@ -62,11 +65,6 @@ bindkey '\t' autosuggest-accept
 
 # bun completions
 [ -s "/home/fira/.bun/_bun" ] && source "/home/fira/.bun/_bun"
-
-# load secrets
-if [ -f "$HOME/.zshrc.private" ]; then
-  source "$HOME/.zshrc.private"
-fi
 
 # Proxies
 
