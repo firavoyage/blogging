@@ -31700,3 +31700,15 @@ hacker news christmas
 
 ---
 
+> Your account has been restricted from using closed-weight models (Anthropic, Google, and OpenAI) to comply with provider access policies. If you believe this is a mistake, please contact support with your proof of identity and provide details on your intended use.
+
+interesting.
+
+openrouter now really bans me from certain models.
+and somehow, stripe does support alipay and wechat pay.
+
+doesnt matter though.
+
+yeah, and google gemma still works.
+
+---
