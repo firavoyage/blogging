@@ -31714,3 +31714,10 @@ doesnt matter though.
 yeah, and google gemma still works.
 
 ---
+
+interesting, hn
+
+https://freenet.org/about/news/freenet-1-0/
+
+---
+
