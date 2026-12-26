@@ -2352,7 +2352,35 @@ ctrl shift jk: add cursor
   - export account login states: cookie editor https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/
   - dev: react developer tools https://addons.mozilla.org/en-US/firefox/addon/react-devtools/
   - normalize the internet: snowflake https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/
+- settings: home: new windows and tabs `blank page`
 - settings: search: trending search suggestions `off`
+- sync
+  - login
+  - `about:keyboard`
+    - unbind bookmark
+    - open sidebar `ctrl+b` <!-- it remembers the last sidebar view -->
+- disable nav bar on hover when fullscreen
+
+  `about:config` `toolkit.legacyUserProfileCustomizations.stylesheets` `on`
+
+  `about:support` profile directory
+
+  ```
+  ~/.config/mozilla/firefox/q50po4rk.default-nightly
+  % mkdir chrome
+  ~/.config/mozilla/firefox/q50po4rk.default-nightly
+  % cd chrome
+  ~/.config/mozilla/firefox/q50po4rk.default-nightly/chrome
+  % touch userChrome.css
+  ~/.config/mozilla/firefox/q50po4rk.default-nightly/chrome
+  % open userChrome.css
+  ```
+
+  ```
+  :root[sizemode="fullscreen"] #navigator-toolbox {
+    display: none !important;
+  }
+  ```
 
 ## `clocks`
 
