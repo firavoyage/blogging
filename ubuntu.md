@@ -3552,6 +3552,8 @@ pnpm add -g cordova
 # monitor: gnome-system-monitor
 sudo apt install -y gnome-system-monitor # system monitor, the legacy
 flatpak install -y flathub net.nokyan.Resources # resources, the modern
+flatpak install -y flathub io.missioncenter.MissionCenter
+sudo apt -y install powertop
 
 # document collaboratively
 # inspired by leohearts
