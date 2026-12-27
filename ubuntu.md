@@ -3554,6 +3554,7 @@ sudo apt install -y gnome-system-monitor # system monitor, the legacy
 flatpak install -y flathub net.nokyan.Resources # resources, the modern
 flatpak install -y flathub io.missioncenter.MissionCenter
 sudo apt -y install powertop
+cargo install jolt-tui
 
 # document collaboratively
 # inspired by leohearts
