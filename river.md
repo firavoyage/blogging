@@ -31734,5 +31734,50 @@ https://freenet.org/about/news/freenet-1-0/
 
 discussion.
 
+```
+intellectual work can be scalable.
+non intellectual work is practically non scalable for you.
+humans are irrelevant on most intellectual work.
+humans will be irrelevant on all intellectual work.
+you should do scalable work.
+
+idk macro econ.
+
+计计算计算计算机的行业就业相关的就业将整个的就业比重大概2% ai将来会最大的影响到这些行业变化。 当不会减少。 就业整体人群。 会因此，新增很多岗位就像计算机当年发明一样。 回新增很多岗位。 更多的人更多的岗位是得益于ai ai将变成工具就像当年计算机啊，帮助很多无关的行业当时用了无关的行业其实都收益于集团级ai将来也是这样，它变成一个工具比如说医生。 开始觉得计算机给医生没有关系诶，但是计算机帮助了医生干很多事，但医生岗位没有减少减轻了医生的负担比如我当年画图 以前人物画图 那人很累的有的计算机之后，我很轻松，我的工作强度比老员工轻松很多 但岗位在。 属于就业等人寿不会变化很多。这是整体大家会变得更轻松。哎呀，更更多的就是一个问题。 那具体的某个岗位大家去竞争这个岗位也还会回到以前的原原来的传统。 可以互掐比较 折页录取这个是远行不变的 
+
+your assumption is
+ai is a tool that creates more jobs than jobs it undercuts.
+or at least, ai creates no new jobs. ai replaces many jobs. it's not significant in the overall job market.
+it's not true.
+
+btw, all human frictions are nothing in the long term, though it may work way longer than your expectation.
+
+well, to support 
+> it's not true.
+it replaces all intellectual jobs.
+specifically, all jobs that involvings sitting in front of an office desk and using a mouse a keyboard and a screen.
+
+i do not reduce my argument.
+*all* intellectual jobs.
+
+是我哪个漂亮 然后帮他做模型哎，我就这个模。 各位老板看后边大家来品这个楼照。这样，你们喜欢吧。圆溜叫它ar和能帮它，但这个楼造成睫毛的样子，还照酒瓶一样照出尊大的样子，一定是人 他可能会被检查。 aridas bounce。 
+
+it's a common counter argument. and a valid one.
+ai has no taste.
+
+你觉得老师会不会期待吗？ 老师跟其他部分肯定老理解的部分跟你们接待叫客人部分肯定会期待，但除了教课之外，还有很多老师的工作。他是不能被期待 就像你们在学校里学知识特别大学的学老师字可能占20%的时间8%10人不是的。 还有个医生。 医生被其他概率非常非常小 来动手术，你说，a high black and就没了。哎呀。姑娘你把家政突破了。哎呀，也能创造一个新药出来，能治疗病挪威 
+
+你没理解，那个你要如果妈妈肯定假设星耀怎么产生就知道多么的难度ai挪位不可能。 buckle。 那是人体实验出来 app我永远不知道ai是更多程度逻辑推理会在已知答案里面签到更优解比如围棋ai我相信很快找到答案向前再打医学不行。 在大自然中合成一个111个物质，那个物质吃下去，就能解决什么一个问题外科手术肯定不用讲了那是动手术肯定不行的 要你肯定不行，整个的行业很难。 还制造了行业也很难比如说你可口可乐麦当劳就不说了制造行业比如鞋，哪个鞋最漂亮design出来的 现在生产线整个基本是机械化 但哪个选漂亮，哪个是时尚品就design出来的 ai怎么样 然后帮他医生惩罚工具结果是人对岗位不会被拒绝 
+
+another common one.
+ai has no way to interact w reality.
+
+吧 设机械相关的a r d银行的非常小 机下还有很多比如汽车是个大行业钢铁的行业轮胎这些行业 你不要看看简单，它是个高科技更多的是化学的 话语相关影响也更小，更小。 化工行业非常复杂的也去化工厂看觉得非常复杂的 那机械行业造船 造汽车造飞机。 this same occument is the same argument，但这个含义很大，我再举个鞋子别别的例子。 比如检查相关的行业 检查 检查 就是检查行业交警啊这些东西，有所notability 你老爸给这个还得这个研研究的不多，但是我，我可以给你找找的还 我看专家难就知道那个上面专业特别多，你老爸社会大的行业会跌下来。 
+
+
+
+```
+
+---
 
 
