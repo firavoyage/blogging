@@ -637,6 +637,7 @@ replaced header 3 dates (`yyyymmdd`) to months (`month year`)
 - `8` 2026.12.28
 - `9` 2026.12.29
 - `10` 2026.12.30
+- `11` 2027.01.01
 
 # gaming
 
