@@ -32,10 +32,10 @@
       "name": "humility data",
       "path": "/home/fira/.humility"
     },
-    {
-      "name": "browser",
-      "path": "../../f/browser"
-    },
+    // {
+    //   "name": "browser",
+    //   "path": "../../f/browser"
+    // },
     // {
     //   "name": "have",
     //   "path": "../../f/have"
